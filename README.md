@@ -1,3 +1,4 @@
+<img width="1376" height="768" alt="Gemini_Generated_Image_3k8w0a3k8w0a3k8w" src="https://github.com/user-attachments/assets/fb34e18c-04f7-497f-800f-465fc256ca1c" />
 
 
 # 🛠️ TechnologyOfflineChatBot
