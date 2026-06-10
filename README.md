@@ -16,6 +16,7 @@ An offline, AI-powered tech support assistant built using Python. It utilizes se
 * **Extensive Knowledge Base:** Pre-loaded with dozens of troubleshooting pairs covering GPUs, CPUs, iPhones, Androids, and basic greetings.
 
 ---
+<img width="502" height="632" alt="Στιγμιότυπο οθόνης 2026-06-10 181707" src="https://github.com/user-attachments/assets/7bb1e2ad-c4a2-4cfa-8f3d-8bcd87e9e8c5" />
 
 ## 🚀 Getting Started
 
@@ -46,6 +47,8 @@ To launch the chatbot application, run the Python script:
 python TechnologyOfflineChatBot.py
 
 ```
+<img width="502" height="632" alt="Στιγμιότυπο οθόνης 2026-06-10 181729" src="https://github.com/user-attachments/assets/3bfbb2fb-c531-4bdd-b6d2-6fe85b8e4a05" />
+
 
 ### Navigating the App
 
